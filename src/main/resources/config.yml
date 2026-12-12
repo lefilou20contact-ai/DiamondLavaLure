@@ -1,8 +1,26 @@
+# ---- Appât (item qui tombe dans la lave) ----
+# Items qui attirent les villageois quand ils touchent la lave
+lure-items:
+  - DIAMOND
 # Rayon (en blocs) dans lequel les villageois sont attirés
 radius: 24.0
-# Durée de l'attraction après qu'un diamant a touché la lave (en secondes)
+# Durée de l'attraction après que l'item a touché la lave (secondes)
 lure-seconds: 6
-# Vitesse horizontale de course (blocs/tick, 0.25 ≈ sprint rapide)
+# Vitesse horizontale de course (blocs/tick)
 speed: 0.25
 # Force du saut
 jump: 0.42
+
+# ---- Villageois piégé sur un bloc, libéré par un joueur ----
+# Taille max (en blocs marchables) d'une "île" pour considérer le villageois piégé
+island-max-size: 40
+# Un joueur est "libérateur" s'il a posé un bloc près du villageois il y a moins de X secondes
+liberator-window-seconds: 20
+# Rayon autour du villageois pour qu'un bloc posé compte
+liberator-radius: 16.0
+# Durée pendant laquelle le villageois suit son libérateur (secondes)
+follow-seconds: 60
+# Vitesse de marche (1.0 = villageois normal, ~1.3 = allure de joueur)
+follow-speed: 1.3
+# Distance à laquelle il s'arrête près du joueur
+follow-stop-distance: 2.5
