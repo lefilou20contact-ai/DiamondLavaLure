@@ -1,0 +1,6 @@
+name: DiamondLavaLure
+version: ${version}
+main: fr.diamondlava.DiamondLavaLure
+api-version: "26.1"
+description: Les villageois ignorent le diamant au sol, mais se jettent dans la lave quand un diamant y tombe.
+author: you

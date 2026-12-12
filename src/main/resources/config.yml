@@ -1,0 +1,8 @@
+# Rayon (en blocs) dans lequel les villageois sont attirés
+radius: 24.0
+# Durée de l'attraction après qu'un diamant a touché la lave (en secondes)
+lure-seconds: 6
+# Vitesse horizontale de course (blocs/tick, 0.25 ≈ sprint rapide)
+speed: 0.25
+# Force du saut
+jump: 0.42
